@@ -1,0 +1,38 @@
+[
+  {
+    "id": "000000000000000000000001",
+    "name": "Atlas Admin",
+    "email": "admin@triptrack.example",
+    "role": "admin"
+  },
+  {
+    "id": "000000000000000000000002",
+    "name": "Maya Patel",
+    "email": "guide1@triptrack.example",
+    "role": "guide"
+  },
+  {
+    "id": "000000000000000000000003",
+    "name": "Luis Moreno",
+    "email": "guide2@triptrack.example",
+    "role": "guide"
+  },
+  {
+    "id": "000000000000000000000004",
+    "name": "Asha Rao",
+    "email": "user1@triptrack.example",
+    "role": "user"
+  },
+  {
+    "id": "000000000000000000000005",
+    "name": "Sam Lee",
+    "email": "user2@triptrack.example",
+    "role": "user"
+  },
+  {
+    "id": "000000000000000000000006",
+    "name": "Noor Ali",
+    "email": "user3@triptrack.example",
+    "role": "user"
+  }
+]

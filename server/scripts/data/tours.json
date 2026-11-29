@@ -1,0 +1,98 @@
+[
+  {
+    "id": "000000000000000000000065",
+    "name": "Western Ghats Day Walk",
+    "difficulty": "easy",
+    "duration": 1,
+    "price": 1200,
+    "summary": "Follow a shaded trail to a ridge above the valley.",
+    "maxGroupSize": 8,
+    "guides": [
+      "000000000000000000000002"
+    ]
+  },
+  {
+    "id": "000000000000000000000066",
+    "name": "Kerala Backwater Paddle",
+    "difficulty": "easy",
+    "duration": 2,
+    "price": 3900,
+    "summary": "Explore quiet canals and stop for lunch in a village.",
+    "maxGroupSize": 8,
+    "guides": [
+      "000000000000000000000003"
+    ]
+  },
+  {
+    "id": "000000000000000000000067",
+    "name": "Jaipur Heritage Walk",
+    "difficulty": "easy",
+    "duration": 1,
+    "price": 950,
+    "summary": "Walk through old markets and visit a hilltop fort.",
+    "maxGroupSize": 8,
+    "guides": [
+      "000000000000000000000002"
+    ]
+  },
+  {
+    "id": "000000000000000000000068",
+    "name": "Spiti Valley Road Trip",
+    "difficulty": "medium",
+    "duration": 6,
+    "price": 15900,
+    "summary": "Cross high passes and spend evenings in village guesthouses.",
+    "maxGroupSize": 8,
+    "guides": [
+      "000000000000000000000003"
+    ]
+  },
+  {
+    "id": "000000000000000000000069",
+    "name": "Coorg Coffee Trails",
+    "difficulty": "easy",
+    "duration": 2,
+    "price": 3200,
+    "summary": "Visit coffee estates and take a guided forest walk.",
+    "maxGroupSize": 8,
+    "guides": [
+      "000000000000000000000002"
+    ]
+  },
+  {
+    "id": "00000000000000000000006a",
+    "name": "Sikkim Ridge Trek",
+    "difficulty": "difficult",
+    "duration": 7,
+    "price": 19500,
+    "summary": "Hike a high-altitude ridge with overnight camps.",
+    "maxGroupSize": 8,
+    "guides": [
+      "000000000000000000000003"
+    ]
+  },
+  {
+    "id": "00000000000000000000006b",
+    "name": "Konkan Coastal Cycle",
+    "difficulty": "medium",
+    "duration": 3,
+    "price": 6800,
+    "summary": "Ride between beaches, fishing villages, and ferry crossings.",
+    "maxGroupSize": 8,
+    "guides": [
+      "000000000000000000000002"
+    ]
+  },
+  {
+    "id": "00000000000000000000006c",
+    "name": "Meghalaya Cave Circuit",
+    "difficulty": "difficult",
+    "duration": 4,
+    "price": 9200,
+    "summary": "Explore limestone caves and trek between river valleys.",
+    "maxGroupSize": 8,
+    "guides": [
+      "000000000000000000000003"
+    ]
+  }
+]

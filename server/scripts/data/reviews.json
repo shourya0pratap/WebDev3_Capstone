@@ -1,0 +1,74 @@
+[
+  {
+    "tour": "000000000000000000000065",
+    "user": "000000000000000000000004",
+    "rating": 3,
+    "text": "The guide explained the route clearly."
+  },
+  {
+    "tour": "000000000000000000000066",
+    "user": "000000000000000000000005",
+    "rating": 4,
+    "text": "The pace was comfortable and the stops were well timed."
+  },
+  {
+    "tour": "000000000000000000000067",
+    "user": "000000000000000000000006",
+    "rating": 5,
+    "text": "Well organised from start to finish."
+  },
+  {
+    "tour": "000000000000000000000068",
+    "user": "000000000000000000000004",
+    "rating": 3,
+    "text": "The guide explained the route clearly."
+  },
+  {
+    "tour": "000000000000000000000069",
+    "user": "000000000000000000000005",
+    "rating": 4,
+    "text": "The pace was comfortable and the stops were well timed."
+  },
+  {
+    "tour": "00000000000000000000006a",
+    "user": "000000000000000000000006",
+    "rating": 5,
+    "text": "Well organised from start to finish."
+  },
+  {
+    "tour": "00000000000000000000006b",
+    "user": "000000000000000000000004",
+    "rating": 3,
+    "text": "The guide explained the route clearly."
+  },
+  {
+    "tour": "00000000000000000000006c",
+    "user": "000000000000000000000005",
+    "rating": 4,
+    "text": "The pace was comfortable and the stops were well timed."
+  },
+  {
+    "tour": "000000000000000000000065",
+    "user": "000000000000000000000006",
+    "rating": 5,
+    "text": "Well organised from start to finish."
+  },
+  {
+    "tour": "000000000000000000000066",
+    "user": "000000000000000000000004",
+    "rating": 3,
+    "text": "The guide explained the route clearly."
+  },
+  {
+    "tour": "000000000000000000000067",
+    "user": "000000000000000000000005",
+    "rating": 4,
+    "text": "The pace was comfortable and the stops were well timed."
+  },
+  {
+    "tour": "000000000000000000000068",
+    "user": "000000000000000000000006",
+    "rating": 5,
+    "text": "Well organised from start to finish."
+  }
+]
